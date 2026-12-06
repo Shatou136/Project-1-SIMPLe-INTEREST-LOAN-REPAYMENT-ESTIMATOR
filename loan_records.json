@@ -1,0 +1,47 @@
+[
+    {
+        "principal": 100000.0,
+        "annual_rate": 10.0,
+        "loan_months": 12,
+        "interest_method": "Simple Interest",
+        "interest": 10000.0,
+        "total_repayment": 110000.0,
+        "monthly_installment": 9166.666666666666
+    },
+    {
+        "principal": 200000.0,
+        "annual_rate": 15.0,
+        "loan_months": 12,
+        "interest_method": "Compound Interest",
+        "interest": 29999.99999999997,
+        "total_repayment": 229999.99999999997,
+        "monthly_installment": 19166.666666666664
+    },
+    {
+        "principal": 300000.0,
+        "annual_rate": 10.0,
+        "loan_months": 24,
+        "interest_method": "Simple Interest",
+        "interest": 60000.0,
+        "total_repayment": 360000.0,
+        "monthly_installment": 15000.0
+    },
+    {
+        "principal": 400000.0,
+        "annual_rate": 8.0,
+        "loan_months": 48,
+        "interest_method": "Simple Interest",
+        "interest": 128000.0,
+        "total_repayment": 528000.0,
+        "monthly_installment": 11000.0
+    },
+    {
+        "principal": 1000000.0,
+        "annual_rate": 10.0,
+        "loan_months": 12,
+        "interest_method": "Simple Interest",
+        "interest": 100000.0,
+        "total_repayment": 1100000.0,
+        "monthly_installment": 91666.66666666667
+    }
+]
